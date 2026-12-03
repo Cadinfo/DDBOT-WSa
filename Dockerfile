@@ -2,7 +2,7 @@
 # 第一阶段：构建阶段 (Builder)
 # ==========================================
 # 使用较新的 Go 版本镜像，确保满足项目 go.mod 的要求
-FROM golang:1.23-alpine AS builder
+FROM golang:alpine AS builder
 
 # 设置工作目录
 WORKDIR /app
